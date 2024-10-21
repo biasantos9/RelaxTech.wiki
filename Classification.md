@@ -37,6 +37,8 @@ Mean accuracy using cross validation: 0,69
 Test set accuracy: 0,5
 Using this feature in the classification of the whole dataset initially used and the data acquired from the members of the group, we obtained such better results, as it is represented on Figures 7 and 8.
 
+![dataset (1)](https://github.com/user-attachments/assets/0512b273-e466-40e7-99dd-4a7a9c7c6f67)
+
 References
 [1] https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10385593/
 [2] https://www.geeksforgeeks.org/support-vector-machine-algorithm/
