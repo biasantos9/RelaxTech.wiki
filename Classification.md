@@ -28,14 +28,25 @@ In this method, the architecture designed employs a combination of convolutions 
 After analyzing the classification report provided by each one of the mentioned models, that compares the results provided before and the results obtained by the model, we chose to proceed with Random Forest one. In the first step of training the models, the best parameters found with GridSearch as the metrics obtained were:
 
 Parameters:
+
 max_depth: None
+
 min_samples_leaf: 1
+
 min_samples_split: 2
+
 n_estimators: 100
+
 Metrics:
+
 Mean accuracy using cross validation: 0,69
+
 Test set accuracy: 0,5
+
 Using this feature in the classification of the whole dataset initially used and the data acquired from the members of the group, we obtained such better results, as it is represented on Figures 7 and 8.
+
+![results (2)](https://github.com/user-attachments/assets/bcc5036f-d908-4b1b-ab01-91e21b9faade)
+
 
 ![dataset (1)](https://github.com/user-attachments/assets/0512b273-e466-40e7-99dd-4a7a9c7c6f67)
 
