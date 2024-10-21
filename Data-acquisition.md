@@ -29,3 +29,10 @@ The dataset is composed of different files named subject{x}-{state}-1.csv, each 
 The acquisition protocol used in the signal acquisition of the dataset was similar to the one adopted in our group's EEG acquisition. For a neutral mental state, a test was carried out without any stimuli - being carried out first, before other test or stimulus, to avoid lasting effects of a relaxed or concentrated mental state. In the relaxation task, the condition implemented for the study subjects was to listen to low-speed music and sound effects designed to aid meditation, while receiving instructions for muscle relaxation and rest. Finally, for concentration, the subjects were instructed to perform the "cup game" in which a ball was hidden under one of three cups, which were then changed positions, with the aim of following the path of the ball and matching its final location.
 
 Lastly, to simulate a real-time acquisition, we made a continuous analysis (pre-processing, feature extraction and classification) of chucks of three seconds of the dataset that runs in loop so that we can evaluate the predictions made and have a more reliable and natural result, more approximate to the goal of the project. After that, we perform the exact same steps with the data acquired from the members of the group, instead of using the dataset.
+
+References
+[1] https://anushmutyala.medium.com/muse-101-how-to-start-developing-with-the-muse-2-right-now-a1b87119be5c
+[2] https://www.krigolsonlab.com/working-with-muse.html
+[3] https://github.com/jordan-bird/eeg-feature-generation
+[4] https://en.wikipedia.org/wiki/Muse_(headband)
+[5] https://choosemuse.com/blogs/news/new-study-mindfulness-using-a-wearable-brain-sensing-device-for-healthcare-professionals-during-a-pandemic-to-manage-burnout
