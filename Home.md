@@ -10,3 +10,13 @@ In this project, we used the Muse Headband to acquire an EEG signal in order to 
 This experiment has significant relevance for university students, especially during exam season, when they spend hours studying continuously without any breaks or distractions. The same principle applies during classes, albeit to a lesser extent. Thinking innovatively, this concept is applicable in any situation where an individual engages in prolonged, concentrated tasks without interruption. We all know that, in such situations, moments of pause and relaxation are crucial for the brain to function optimally and to successfully perform its functions. Our solution aims to make users' lives easier and happier, reducing the lack of productivity due to brain stress.
 
 Future work is based on incorporating this solution into a wearable device, simulated through a simple circuit and an Arduino microcontroller, so that the user can free themselves from addictive devices present at all hours of their daily life, such as the mobile phone and computer, allowing the use of only a simple, comfortable device with light alerts.
+
+Keywords: EEG, classification, real-time, neurofeedback
+References
+[1] https://www.singlecare.com/blog/news/stress-statistics/
+[2] https://www.weforum.org/agenda/2022/11/international-stress-awareness-week-mental-health/#:~:text=Four%20in%20ten%20people%20worldwide%20report%20feeling%20regularly,aims%20to%20raise%20awareness%20of%20a%20global%20problem.
+[3] https://sapienlabs.org/wp-content/uploads/2024/03/4th-Annual-Mental-State-of-the-World-Report.pdf
+[4] https://eco.sapo.pt/2022/01/19/portugal-e-o-terceiro-pais-com-maiores-niveis-de-stress-da-europa/
+[5] https://www.who.int/news-room/questions-and-answers/item/stress
+[6] https://smallbusinessprices.co.uk/european-employee-burnout/
+[7] https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2021.719869/full
