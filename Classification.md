@@ -29,19 +29,15 @@ After analyzing the classification report provided by each one of the mentioned 
 
 Parameters:
 
-max_depth: None
-
-min_samples_leaf: 1
-
-min_samples_split: 2
-
-n_estimators: 100
+- max_depth: None
+- min_samples_leaf: 1
+- min_samples_split: 2
+- n_estimators: 100
 
 Metrics:
 
-Mean accuracy using cross validation: 0,69
-
-Test set accuracy: 0,5
+- Mean accuracy using cross validation: 0,69
+- Test set accuracy: 0,5
 
 Using this feature in the classification of the whole dataset initially used and the data acquired from the members of the group, we obtained such better results, as it is represented on Figures 7 and 8.
 
