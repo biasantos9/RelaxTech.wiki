@@ -12,7 +12,9 @@ This experiment has significant relevance for university students, especially du
 Future work is based on incorporating this solution into a wearable device, simulated through a simple circuit and an Arduino microcontroller, so that the user can free themselves from addictive devices present at all hours of their daily life, such as the mobile phone and computer, allowing the use of only a simple, comfortable device with light alerts.
 
 Keywords: EEG, classification, real-time, neurofeedback
+
 References
+
 [1] https://www.singlecare.com/blog/news/stress-statistics/
 [2] https://www.weforum.org/agenda/2022/11/international-stress-awareness-week-mental-health/#:~:text=Four%20in%20ten%20people%20worldwide%20report%20feeling%20regularly,aims%20to%20raise%20awareness%20of%20a%20global%20problem.
 [3] https://sapienlabs.org/wp-content/uploads/2024/03/4th-Annual-Mental-State-of-the-World-Report.pdf
