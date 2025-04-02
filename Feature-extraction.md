@@ -26,12 +26,13 @@ In this context, bandwidth refers to the range of frequencies around each target
 ## Feature selection
 By leveraging the advantages of the Multitaper method, we aim to extract comprehensive information that can effectively discriminate between different neurological conditions, then the selected features for application to the classification models originate all from the multitaper method. Among these features are:
 
-The mean which represents the average value of the signal across time;
-The average power, which quantifies the overall power present in the signal;
-The variance, which measures the spread or dispersion of the signal values around the mean;
-The kurtosis, which assesses the peakedness or flatness of the signal distribution, indicating the presence of extreme values [12];
-The skewness indicates the asymmetry of the signal distribution, identifying whether it is skewed to the left or right [12];
-The theta, alpha, beta, and gamma wave powers, which represent the power levels within specific frequency bands
+- The mean which represents the average value of the signal across time;
+- The average power, which quantifies the overall power present in the signal;
+- The variance, which measures the spread or dispersion of the signal values around the mean;
+- The kurtosis, which assesses the peakedness or flatness of the signal distribution, indicating the presence of extreme values [12];
+- The skewness indicates the asymmetry of the signal distribution, identifying whether it is skewed to the left or right [12];
+- The theta, alpha, beta, and gamma wave powers, which represent the power levels within specific frequency bands
+
 Evaluating the results using each one of this features in the classification task, we chose to select beta power since it demonstrated distinctive better resutls in comparison to the remaining features, separating better the three mental states.
 
 References
